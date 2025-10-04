@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Odds Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="app-container">
+    <div class="app-card">
+      <h1 class="app-title">Weather Odds</h1>
+
+      <div id="map" class="map"></div>
+
+      <input type="text" id="cityInput" placeholder="Enter a city" class="app-input" />
+      <button id="searchCity" class="app-button">Search City</button>
+
+      <input type="date" id="dateInput" class="app-input" />
+
+      <select id="variableSelect" class="app-input">
+        <option value="T2M_MAX">Max Temperature (°C)</option>
+        <option value="T2M_MIN">Min Temperature (°C)</option>
+        <option value="PRECTOTCORR">Precipitation (mm)</option>
+        <option value="WS2M">Wind Speed (m/s)</option>
+      </select>
+
+      <div class="threshold-container">
+        <input type="number" id="thresholdInput" placeholder="Threshold" class="app-input" />
+        <select id="comparisonSelect" class="app-input">
+          <option value="gt">Greater than</option>
+          <option value="lt">Less than</option>
+        </select>
+      </div>
+
+      <button id="getWeather" class="app-button">Get Weather Odds</button>
+      <button id="downloadCSV" class="app-button">Download CSV</button>
+      <button id="downloadPNG" class="app-button">Download PNG</button>
+
+      <h2 class="results-title">Results</h2>
+      <!-- Canvas size set to 10x12 cm -->
+      <canvas id="resultsChart" width="378" height="454"></canvas>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

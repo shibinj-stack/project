@@ -1,0 +1,93 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* App container centered */
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #f0f4ff, #d9e4ff);
+  padding: 10px;
+}
+
+/* Card style to look like mobile app */
+.app-card {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  padding: 20px;
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Title */
+.app-title {
+  text-align: center;
+  color: #3b3b98;
+  margin-bottom: 10px;
+}
+
+/* Map */
+.map {
+  height: 250px;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+/* Inputs */
+.app-input {
+  padding: 12px 10px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  width: 100%;
+}
+
+/* Buttons */
+.app-button {
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  background: #3b3b98;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.app-button:hover {
+  background: #575fcf;
+}
+
+/* Threshold inputs side by side */
+.threshold-container {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Results box */
+.results-box {
+  background: #f0f0f0;
+  padding: 10px;
+  border-radius: 12px;
+  max-height: 200px;
+  overflow-y: auto;
+  font-size: 14px;
+}
+
+/* Results title */
+.results-title {
+  margin-top: 10px;
+  text-align: center;
+  color: #3b3b98;
+}
